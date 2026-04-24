@@ -1,0 +1,38 @@
+# ============================================================
+#  Nearby Services Finder — Security .htaccess
+# ============================================================
+
+# Block access to sensitive files
+<FilesMatch "\.(bak|sql|log|txt|env|md|gitignore)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# Block access to sensitive config file
+<Files "env_config.php">
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+# Block access to logs directory
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^logs/ - [F,L]
+</IfModule>
+
+# Prevent directory listing
+Options -Indexes
+
+# Block access to .htaccess itself
+<Files ".htaccess">
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+# PHP security headers
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set X-XSS-Protection "1; mode=block"
+    Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>

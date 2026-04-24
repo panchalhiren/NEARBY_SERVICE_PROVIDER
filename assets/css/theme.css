@@ -1,0 +1,114 @@
+/* ===== LIGHT MODE OVERRIDES ===== */
+body.light-mode {
+    background: linear-gradient(-45deg, #e0f2fe, #bfdbfe, #ddd6fe, #ede9fe) !important;
+    background-size: 400% 400% !important;
+    animation: gradientMove 15s ease infinite !important;
+    color: #0f172a !important;
+}
+
+/* Sidebar */
+body.light-mode .sidebar {
+    background: rgba(255,255,255,0.7) !important;
+    border-right: 1px solid rgba(0,0,0,0.1) !important;
+}
+body.light-mode .sidebar a {
+    color: #334155 !important;
+}
+body.light-mode .sidebar a:hover,
+body.light-mode .sidebar a.active {
+    background: #0ea5e9 !important;
+    color: white !important;
+}
+
+/* Glass cards */
+body.light-mode .glass-card {
+    background: rgba(255,255,255,0.75) !important;
+    border: 1px solid rgba(0,0,0,0.08) !important;
+    color: #0f172a !important;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08) !important;
+}
+body.light-mode .glass-card h5,
+body.light-mode .glass-card h6,
+body.light-mode .glass-card small,
+body.light-mode .glass-card p { color: #334155 !important; }
+
+/* Stat cards */
+body.light-mode .stat-card {
+    background: rgba(255,255,255,0.8) !important;
+    border: 1px solid rgba(14,165,233,0.3) !important;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06) !important;
+}
+
+/* Tables */
+body.light-mode .custom-table {
+    background: rgba(255,255,255,0.8) !important;
+    border: 1px solid rgba(0,0,0,0.08) !important;
+}
+body.light-mode .table th { color: #0ea5e9 !important; }
+body.light-mode .table td { color: #0f172a !important; border-bottom: 1px solid rgba(0,0,0,0.06) !important; }
+body.light-mode .table tr:hover { background: rgba(0,0,0,0.03) !important; }
+
+/* Fav cards / res-cards / order-cards */
+body.light-mode .fav-card,
+body.light-mode .res-card,
+body.light-mode .order-card,
+body.light-mode .summary-card {
+    background: rgba(255,255,255,0.8) !important;
+    border: 1px solid rgba(0,0,0,0.08) !important;
+    color: #0f172a !important;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07) !important;
+}
+body.light-mode .fav-card:hover,
+body.light-mode .res-card:hover,
+body.light-mode .order-card:hover {
+    background: rgba(255,255,255,0.95) !important;
+    border-color: rgba(14,165,233,0.4) !important;
+}
+
+/* Text overrides */
+body.light-mode h1, body.light-mode h2, body.light-mode h3,
+body.light-mode h4, body.light-mode h5, body.light-mode h6 { color: #0f172a !important; }
+body.light-mode .text-secondary { color: #64748b !important; }
+body.light-mode .text-white-50 { color: #475569 !important; }
+body.light-mode .location-text { color: #475569 !important; }
+
+/* Header/navbar */
+body.light-mode .header-sticky,
+body.light-mode .top-bar,
+body.light-mode .navbar-custom,
+body.light-mode .header {
+    background: rgba(255,255,255,0.85) !important;
+    border-bottom: 1px solid rgba(0,0,0,0.1) !important;
+}
+body.light-mode .header-sticky h5,
+body.light-mode .top-bar h5 { color: #0f172a !important; }
+
+/* Progress tracker */
+body.light-mode .step-circle {
+    background: rgba(255,255,255,0.9) !important;
+    border-color: rgba(0,0,0,0.15) !important;
+    color: #334155 !important;
+}
+body.light-mode .step-label { color: #64748b !important; }
+body.light-mode .step.done .step-circle { background: #10b981 !important; color: white !important; }
+body.light-mode .step.active .step-circle { background: #38bdf8 !important; color: white !important; }
+
+/* Detail rows */
+body.light-mode .detail-row { border-bottom: 1px solid rgba(0,0,0,0.07) !important; color: #334155 !important; }
+
+/* Toggle button */
+.theme-toggle {
+    width: 42px; height: 42px; border-radius: 50%;
+    border: none; cursor: pointer;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    font-size: 18px;
+    display: flex; align-items: center; justify-content: center;
+    transition: all 0.3s; flex-shrink: 0;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+.theme-toggle:hover { transform: scale(1.1); background: rgba(255,255,255,0.25); }
+body.light-mode .theme-toggle {
+    background: rgba(0,0,0,0.08) !important;
+    border-color: rgba(0,0,0,0.15) !important;
+}

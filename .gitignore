@@ -1,0 +1,47 @@
+# Sensitive config - NEVER upload these
+env_config.php
+.env
+.env.local
+
+# Log files
+logs/
+*.log
+
+# Upload folder (user files)
+uploads/
+
+# Debug and test files
+debug_*.php
+test_*.php
+check_*.php
+
+# Database setup and migration files
+*.sql
+
+# Documentation and notes
+*.txt
+testing_report*.txt
+backend_logic_reference.txt
+otp_steps.txt
+
+# Generated files
+gantt_chart.html
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# PHP temporary files
+*.tmp
+*.bak
+
+# Composer lock file (optional, uncomment if needed)
+# composer.lock
+
+# PHPMailer (install via composer instead)
+# PHPMailer/
